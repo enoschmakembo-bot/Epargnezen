@@ -1,0 +1,6 @@
+{
+  "name": "ÉpargneZen",
+  "description": "Gérez vos revenus et dépenses, automatisez votre épargne par arrondi, visualisez vos progrès, exportez en PDF et profitez d'un coach financier IA sécurisé par empreinte digitale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
